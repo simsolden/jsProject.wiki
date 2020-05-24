@@ -62,7 +62,7 @@ Pour l'instant, quatre ressources sont disponible:
 	/comments     ~ comments
 	/users        ~ users
 
-## Liste des utilisateurs complète (implémenté)
+## Liste complète des utilisateurs (implémenté)
 
 * (1, 'rachida'),
 * (2, 'youssef'),
@@ -71,7 +71,7 @@ Pour l'instant, quatre ressources sont disponible:
 * (5, 'myriam'),
 * (6, 'ced'),
 
-## Liste des utilisateurs complète (non implémenté)
+## Liste complète des utilisateurs (non implémenté)
 
 * (1, 'ced'),
 * (2, 'bob'),
