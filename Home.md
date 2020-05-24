@@ -1,4 +1,4 @@
 # jsProject Documentation
 
 ***
-La documentation suivante présente l'application et son utilisation ainsi qu'une explication poussée de ses fonctionnalités
+The following documentation outlines how to use the application found in this repository with an explanation of its features
