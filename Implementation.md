@@ -62,3 +62,30 @@ Pour l'instant, quatre ressources sont disponible:
 	/wines       13 wines
 	/comments     ~ comments
 	/users        ~ users
+
+## Liste des utilisateurs complètes (non implémenté)
+
+(1, 'ced'),
+(2, 'bob'),
+(3, 'radad'),
+(4, 'adam'),
+(5, 'alain'),
+(6, 'amin'),
+(7, 'amine'),
+(8, 'angeline'),
+(9, 'badreddine'),
+(10, 'belkacem'),
+(11, 'gregory'),
+(12, 'ismail'),
+(13, 'appolinaire'),
+(14, 'kwasi'),
+(15, 'manuel'),
+(16, 'maxime'),
+(17, 'myriam'),
+(18, 'nathalie'),
+(19, 'mamadou'),
+(20, 'rachida'),
+(21, 'simon'),
+(22, 'thomas'),
+(23, 'youssef'),
+(24, 'nathan')
