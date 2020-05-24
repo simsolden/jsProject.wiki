@@ -1,7 +1,6 @@
-## The cellar / API backend distributes a web service which provides the data to the client application in JSON or XML format
+## Le backend caviste/api distribue un service Web qui fournit les données à l'application cliente au format JSON ou XML. 
 
-This REST API responds to the following commands:
-
+Cette API REST répond aux commandes suivantes :
 
 | URL           | Method        | Action        |
 | ------------- | ------------- | ------------- |
