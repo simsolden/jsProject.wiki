@@ -1,7 +1,7 @@
-This project has been realised for the client script course given by Mr. Cédric Ruth
+Le projet présent dans ce repository a été réalisé pour le cours de scripts clients donné par le professeur Cédric Ruth, enseignant à l'EPFC
 
-It's name is "Projet Caviste" and was realised by different group of students. The authors of this version can be found on the readme
+Le nom de ce projet est "Votre Caviste 2020". Les auteurs de cette version peuvent être trouvés dans le readme
 
-![Project caviste interface](https://puu.sh/FNQG6/dc3f63e897.png)
+![Interface du projet caviste](https://puu.sh/FOjNr/594cc5e935.png)
 
 
