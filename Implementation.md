@@ -1,4 +1,4 @@
-The cellar / API backend distributes a web service which provides the data to the client application in JSON or XML format.
+## The cellar / API backend distributes a web service which provides the data to the client application in JSON or XML format
 
 This REST API responds to the following commands:
 
@@ -20,3 +20,45 @@ DELETE |	/api/wines/10/comments/3 |	Supprime le commentaire 3 du vin 10
 POST |	/api/wines/10/pictures FormData |	Ajoute une image pour le vin 10
 DELETE |	/api/wines/10/pictures/2 |	Supprime l’image 2 du vin 10
 GET |	/api/wines/10/pictures Authorization |	Récupère les images supplémentaires pour le vin 10 (de 0 à 3 images stockées dans le dossier uploads)
+
+## Méthode GET
+
+Lancez ce code dans la console ou depuis un site client sous http://localhost:80
+
+`fetch('https://cruth.phpnet.org/epfc/caviste/public/index.php/api/wines')`
+	  `.then(response => response.json())`
+	  `.then(json => console.log(json))`
+	
+## Exemple de méthode PUT
+
+Lancez ce code dans la console ou depuis un site client sous http://localhost:80
+
+	const wineId = 10;	//Try with other id value
+	const apiURL = 'https://cruth.phpnet.org/epfc/caviste/public/index.php/api';
+	const options = {
+        'method': 'PUT',
+        'body': { "like" : true },	//Try with true or false
+        'mode': 'cors',
+        'headers': {
+            'content-type': 'application/json; charset=utf-8',
+            'Authorization': 'Basic '+btoa('ced:123')	//Try with other credentials (login:password)
+        }
+    };
+    
+    const fetchURL = '/wines/'+wineId+'/like';
+    
+    fetch(apiURL + fetchURL, options).then(function(response) {
+        if(response.ok) {
+            response.json().then(function(data){
+                console.log(data);
+            });
+        }
+    });
+
+## Resources
+
+Pour l'instant, quatre ressources sont disponible:
+
+	/wines       13 wines
+	/comments     ~ comments
+	/users        ~ users
